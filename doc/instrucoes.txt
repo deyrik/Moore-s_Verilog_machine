@@ -1,0 +1,6 @@
+Instruções para executar o código:
+
+1 -> cd src
+2 -> iverilog -o maquina_moore_tb.vvp maquina_moore_tb.v
+3 -> vvp maquina_moore_tb.vvp
+4 -> gtkwave maquina_moore_tb.vvp
